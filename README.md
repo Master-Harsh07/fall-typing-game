@@ -1,20 +1,60 @@
-# Fall-Typing-Game
 
-A browser game where you type falling words before they hit the ground.
+<div align="center">
+# ⌨️ Fall Typing Game
 
-Live site: https://master-harsh07.github.io/fall-typing-game/
+**Type the falling words before they hit the ground!**
 
-## How to play
-1. Click Start game.
-2. Type each falling word. It disappears when you finish it.
-3. You have 5 lives. A word that hits the ground costs one life.
-4. The game gets faster as your level goes up.
+🟨 **JavaScript** &nbsp;•&nbsp; 🌐 **GitHub Pages**
 
-## Features
-- Score, level, lives and live WPM
-- High score saved in your browser
-- Dark mode support
+### [▶️ Play Now](https://master-harsh07.github.io/fall-typing-game/)
 
-## Built with
-- Python
-- GitHub Pages
+</div>
+
+---
+
+## 🎮 How to Play
+
+1. Click **Start game**.
+2. Type each falling word. It disappears as soon as you finish it, so there's no need to press Enter.
+3. You have **5 lives**. Each word that hits the ground costs one.
+4. Survive as long as you can. The game gets faster as your level goes up.
+
+## ✨ Features
+
+| Feature | What it does |
+|---|---|
+| 🏆 High score | Saved in your browser |
+| ⚡ Live WPM | Shows your typing speed as you play |
+| 📈 Levels | One level up for every 8 words |
+| 🎯 Word highlight | Matching words light up as you type |
+| 🌙 Dark mode | Follows your device setting |
+
+## 🧮 Scoring
+
+Each word earns **one point per letter**. For example, `rocket` is worth 6 points.
+
+## 🚀 Run It Locally
+
+```bash
+git clone https://github.com/master-harsh07/fall-typing-game.git
+cd fall-typing-game
+```
+
+Then open `index.html` in your browser. No installation needed.
+
+## 📁 Project Structure
+
+```
+fall-typing-game/
+├── index.html   # loads the game
+├── script.js    # layout, styles and game logic
+└── README.md
+```
+
+---
+
+<div align="center">
+
+Made by **Harsh** · ⭐ Star this repo if you enjoyed it!
+
+</div>
