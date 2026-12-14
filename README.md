@@ -1,5 +1,5 @@
-
 <div align="center">
+
 # ⌨️ Fall Typing Game
 
 **Type the falling words before they hit the ground!**
@@ -41,6 +41,14 @@ cd fall-typing-game
 ```
 
 Then open `index.html` in your browser. No installation needed.
+
+## 🤖 Use of AI for Learning
+
+I used an AI assistant (Claude) as a learning helper in this project:
+
+- 🔄 Converting the game from a single HTML file to JavaScript
+- 🛠️ Troubleshooting GitHub Pages when the site showed the README
+- 📝 Writing and formatting this README
 
 ## 📁 Project Structure
 
