@@ -1,63 +1,67 @@
 <div align="center">
 
-# ⌨️ Fall Typing Game
+# 😊 Emotion Detector
 
-**Type the falling words before they hit the ground!**
+**Your facial expression, read in real time through your webcam!**
 
-🟨 **JavaScript** &nbsp;•&nbsp; 🌐 **GitHub Pages**
+🟨 **JavaScript** &nbsp;•&nbsp; 🧠 **face-api.js** &nbsp;•&nbsp; 🌐 **GitHub Pages**
 
-### [▶️ Play Now](https://master-harsh07.github.io/fall-typing-game/)
+### [▶️ Try It Live](https://master-harsh07.github.io/emotion-detector/)
 
 </div>
 
 ---
 
-## 🎮 How to Play
+## 🎮 How to Use
 
-1. Click **Start game**.
-2. Type each falling word. It disappears as soon as you finish it, so there's no need to press Enter.
-3. You have **5 lives**. Each word that hits the ground costs one.
-4. Survive as long as you can. The game gets faster as your level goes up.
+1. Open the live site.
+2. Allow camera access when your browser asks.
+3. Face the camera in good light.
+4. Watch your emotion appear on screen.
 
-## ✨ Features
+## ⚙️ How It Works
 
-| Feature | What it does |
-|---|---|
-| 🏆 High score | Saved in your browser |
-| ⚡ Live WPM | Shows your typing speed as you play |
-| 📈 Levels | One level up for every 8 words |
-| 🎯 Word highlight | Matching words light up as you type |
-| 🌙 Dark mode | Follows your device setting |
+The site uses **face-api.js**. A small neural network looks at your face and gives a probability for 7 emotions. The highest one is shown.
 
-## 🧮 Scoring
+| 😐 | 😄 | 😢 | 😠 | 😨 | 🤢 | 😲 |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Neutral | Happy | Sad | Angry | Fearful | Disgusted | Surprised |
 
-Each word earns **one point per letter**. For example, `rocket` is worth 6 points.
+## 🔒 Privacy
+
+Everything runs in your browser. Video is **never uploaded or stored**.
+
+## 🛠️ Built With
+
+- 🧱 HTML, CSS and JavaScript
+- 🧠 face-api.js
+- 🌐 GitHub Pages
 
 ## 🚀 Run It Locally
 
 ```bash
-git clone https://github.com/master-harsh07/fall-typing-game.git
-cd fall-typing-game
+git clone https://github.com/Master-Harsh07/emotion-detector.git
+cd emotion-detector
+python -m http.server 8000
 ```
 
-Then open `index.html` in your browser. No installation needed.
-
-## 🤖 Use of AI for Learning
-
-I used an AI assistant (Claude) as a learning helper in this project:
-
-- 🔄 Converting the game from a single HTML file to JavaScript
-- 🛠️ Troubleshooting GitHub Pages when the site showed the README
-- 📝 Writing and formatting this README
+Then open `http://localhost:8000` in your browser and allow camera access.
 
 ## 📁 Project Structure
 
 ```
-fall-typing-game/
-├── index.html   # loads the game
-├── script.js    # layout, styles and game logic
+emotion-detector/
+├── index.html   # page, styles and detection code
 └── README.md
 ```
+
+## ⚠️ Limitations
+
+Results depend on lighting, camera angle and how clearly your face is visible. It is a fun estimate, not a real measure of feelings.
+
+## 🤖 Use of AI for Learning
+
+I used an AI assistant (Claude) as a learning helper to write and format this README.
 
 ---
 
